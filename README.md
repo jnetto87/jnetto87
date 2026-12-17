@@ -109,8 +109,8 @@ Acredito que saber utilizar boas ferramentas também faz parte de aprender a des
 ## 📊 Meu GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&bg_color=251344&title_color=ed4f9b&icon_color=35c9d0&text_color=ffffff&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&bg_color=251344&title_color=ed4f9b&text_color=ffffff&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jnetto87&show_icons=true&theme=tokyonight&bg_color=251344&title_color=ed4f9b&icon_color=35c9d0&text_color=ffffff&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jnetto87&layout=compact&theme=tokyonight&bg_color=251344&title_color=ed4f9b&text_color=ffffff&hide_border=true" />
 </p>
 
 ---
